@@ -34,7 +34,7 @@ Each member of the DAO must have a twitter account so they can connect their Len
 
 In order to join a league, and participate in those Pacts, there is a one time 10% fee per league to join and participate. This fee is used to fund insurance. Insurance is used to pay out fellow Pact members (called "comrades"). Intended as a protection if a comrade becomes hospitalized or dies before all the Pact are completed. If the fund is empty then no insurance is paid out. This is part of our known risks.
 
-Leagues are based on member funding levels. Funding levels are the amounts that members of that league expect to pay for ANY Pacts created in this league. For example a $100 dollar Pact will mean each member MUST pay $100 each cycle to their Pact Comrades.
+Leagues are based on member funding levels. Funding levels are the amounts that members of that league expect to pay for ANY Pacts created in this league. For example a $100 dollar Pact will mean each member MUST pay $100 each cycle to their Pact Comrades. (Names of Leagues from smallest to largest are Shrimp, Crab, Octopus, Fish, Dolphin, Shark, Whale, Humpback)
 
 Cycles is the DAOs way of tracking funding windows. The cycle is agreed on by the Pact Comrades by accepting the Pact terms. Suggested cycles are 2 weeks or 1 month. But comrades can set ANY value they wish, even down to a day. This requirement means that the full term of the Pact is determined by the number of Pact members. For example a three (3) member pact with 1 month cycles will have a Pact term of 3 months total.
 
